@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Tema Livre — Adapte este template para o tema do seu grupo. Site acessível com HTML semântico, CSS e JavaScript." />
+  <title>Vintage Blue | Site de Jeans</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <!-- ════════════════════════════ CABEÇALHO ════════════════════════════ -->
+  <a class="skip-link" href="#feminino">Pular para o conteúdo</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Vintage Blue - Página inicial">
+        <img src="../img/logo-vintage-jeans.jpeg" alt="logo-vintage-jeans"
+          style="max-width: 300px; max-height: 200px; border-radius: 20px;">
+      </a>
+
+      <nav class="navbar" aria-label="Menu principal">
+        <!-- Botão para Mobile -->
+        <button class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="#feminina">Feminino</a></li>
+            <li><a href="#masculina">Masculino</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+          </ul>
+        </nav>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════ CONTEÚDO ════════════════════════════ -->
+  <main id="conteudo">
+    <!-- INICIO DO CONTEÚDO -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container">
+        <h1 id="hero-titulo">Vintage Blue</h1>
+        <p class="hero-tagline">Jeans feitos para marcar épocas.</p>
+        <a href="#jeans" class="btn btn-primary">Ver Produtos</a>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre" aria-labelledby="sobre-titulo" class="section">
+      <div class="container">
+        <div class="card">
+          <div class="box">
+            <h2 id="sobre-titulo">Sobre nós</h2>
+            <p>A <strong>Vintage Blue</strong> nasceu da paixão pelo jeans e pela ideia de criar peças com personalidade
+              e
+              autenticidade. Inspirados pelo estilo vintage e pela liberdade das ruas, começamos com poucos modelos
+              feitos à
+              mão, sempre buscando unir conforto, qualidade e atitude em cada detalhe.
+              Com o tempo, aquilo que era apenas um sonho virou uma marca. Hoje, a Vintage Blue continua carregando a
+              mesma
+              essência do início: criar jeans que não seguem apenas tendências, mas contam histórias através do estilo
+              de
+              quem veste.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDS DE ROUPAS FEMININAS -->
+    <section id="feminina" aria-labelledby="feminina-titulo" class="section section-alt">
+      <div class="container">
+        <div class="card">
+          <div class="box">
+            <h2 id="feminina-titulo">Seção Feminina</h2>
+            <p class="section-intro">Escolha seus favoritos. Use os botões para adicionar ao pedido.</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <!-- SEÇÃO FEMININA -->
+                <img src="../img/conjuto-jeans.png" alt="classic blue">
+                <h3>Classic Blue</h3>
+                <p><strong>Tamanho:</strong> P à XGG<br>
+                  <strong>Cor:</strong> Azul Royal
+                </p>
+                <p class="price">R$ <span>149,99</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Classic Blue ao pedido">Adicionar</button>
+              </article>
+              <article class="card">
+                <img src="../img/jaqueta-preta-f.png" alt="jaqueta preta jeans">
+                <h3>Black Vintage</h3>
+                <p><strong>Tamanho:</strong> P à XGG <br>
+                  <strong>Cor:</strong> Preto Pretissimo
+                </p>
+                <p class="price">R$ <span>89,99</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Black Vintage ao pedido">Adicionar</button>
+              </article>
+              <article class="card">
+                <img src="../img/jeans-boca-sino.png" alt="jeans boca de sino">
+                <h3>Vintage Flare</h3>
+                <p><strong>Tamanho:</strong> 34 à 44<br>
+                  <strong>Cor:</strong> Azul Terroso
+                </p>
+                <p class="price">R$ <span>114,99</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Vintage Flare ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CARDS DE ROUPAS MASCULINAS -->
+    <section id="masculina" aria-labelledby="masculina-titulo" class="section section-alt">
+      <div class="container">
+        <div class="card">
+          <div class="box">
+            <h2 id="masculina-titulo">Seção Masculina</h2>
+            <p class="section-intro">Escolha seus favoritos. Use os botões para adicionar ao pedido.</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <img src="../img/conjunto-roupa-m.png" alt="conjunto de roupa">
+                <h3>Urban Denim</h3>
+                <p><strong>Tamanho:</strong> P à XGG<br>
+                  <strong>Cor:</strong> Azul Meia-Noite
+                </p>
+                <p class="price">R$ <span>159,99</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Urban Denim ao pedido">Adicionar</button>
+              </article>
+              <article class="card">
+                <img src="../img/jaqueta-clara-m.png" alt="jaqueta clara">
+                <h3>Vintage Ice Denim</h3>
+                <p><strong>Tamanho:</strong> P à XGG<br>
+                  <strong>Cor:</strong> Azul Ceú-Clarinho
+                </p>
+                <p class="price">R$ <span>79,99</span></p>
+                <button type="button" class="btn-add"
+                  aria-label="Adicionar Vintage Ice Denim ao pedido">Adicionar</button>
+              </article>
+              <article class="card">
+                <img src="../img/calca-baggy-m.png" alt="calça baggy m">
+                <h3>Black Baggy Denim</h3>
+                <p><strong>Tamanho:</strong> P à XGG<br>
+                  <strong>Cor:</strong> Preto Fosco
+                </p>
+                <p class="price">R$ <span>119,99</span></p>
+                <button type="button" class="btn-add"
+                  aria-label="Adicionar Serviço/Produto 6 ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="pedido-box" role="status" aria-live="polite" aria-atomic="true">
+      <strong>Pedido:</strong> <span id="contador-pedido">0</span> item(ns)
+    </div>
+
+    <!-- DEPOIMENTO DO CLIENTE -->
+    <section id="contato" aria-labelledby="contato-titulo" class="section">
+      <div class="container">
+        <div class="card">
+          <div class="box">
+            <h2 id="contato-titulo">Fale conosco</h2>
+            <form class="form" novalidate>
+              <div class="form-row">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" required aria-required="true" />
+              </div>
+              <div class="form-row">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" required aria-required="true" />
+              </div>
+              <div class="form-row">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required aria-required="true"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Enviar</button>
+              <p class="form-feedback" role="alert" aria-live="assertive" id="form-feedback"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="ano"></span> Vintage Blue. Projeto educacional — Feito por <strong>Script Sisters</strong> 🔗.
+      </p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/luhpns/" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+
+</html>
